@@ -1,0 +1,10 @@
+plugins {
+    id 'org.springframework.boot'
+}
+
+dependencies {
+    implementation 'org.springframework.boot:spring-boot-starter-web'
+    implementation project(':bank-api-spring-boot-starter')
+    testImplementation project(':bank-api-testkit')
+    testImplementation 'org.springframework.boot:spring-boot-starter-test'
+}

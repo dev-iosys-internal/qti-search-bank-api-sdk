@@ -1,0 +1,8 @@
+dependencies {
+    api project(':bank-api-core')
+    api 'org.junit.jupiter:junit-jupiter-api'
+    api 'org.assertj:assertj-core'
+    api 'org.springframework.boot:spring-boot-starter-test'
+
+    runtimeOnly 'org.junit.jupiter:junit-jupiter-engine'
+}

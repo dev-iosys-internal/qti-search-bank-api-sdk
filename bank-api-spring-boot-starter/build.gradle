@@ -1,0 +1,3 @@
+dependencies {
+    api project(':bank-api-spring-boot-autoconfigure')
+}

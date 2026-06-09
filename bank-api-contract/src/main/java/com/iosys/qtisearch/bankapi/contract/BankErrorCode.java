@@ -1,0 +1,14 @@
+package com.iosys.qtisearch.bankapi.contract;
+
+public enum BankErrorCode {
+  INVALID_REQUEST,
+  VALIDATION_ERROR,
+  UNAUTHORIZED,
+  FORBIDDEN,
+  UNAUTHORIZED_IP,
+  BANK_ITEM_NOT_FOUND,
+  BANK_PAPER_NOT_FOUND,
+  BANK_RATE_LIMITED,
+  SERVICE_UNAVAILABLE,
+  INTERNAL_ERROR
+}

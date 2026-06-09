@@ -1,0 +1,22 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        mavenCentral()
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        mavenCentral()
+    }
+}
+
+rootProject.name = 'qti-search-bank-api-sdk'
+
+include 'bank-api-contract'
+include 'bank-api-core'
+include 'bank-api-spring-boot-autoconfigure'
+include 'bank-api-spring-boot-starter'
+include 'bank-api-testkit'
+include 'samples:spring-bank-adapter-sample'

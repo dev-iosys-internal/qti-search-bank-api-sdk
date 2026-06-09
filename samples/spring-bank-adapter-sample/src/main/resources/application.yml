@@ -1,0 +1,11 @@
+qti-search:
+  bank-api:
+    enabled: true
+    base-path: /bank-api
+    default-page-size: 500
+    max-page-size: 1000
+    expose-qti-xml: false
+    auth:
+      enabled: true
+      bearer-token: sample-search-token
+      required-search-engine-id: qti-search-engine
