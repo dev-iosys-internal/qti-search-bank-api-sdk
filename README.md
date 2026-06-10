@@ -18,8 +18,8 @@ samples/spring-bank-adapter-sample
 문제은행 서비스는 starter와 testkit을 추가한다.
 
 ```gradle
-implementation "com.iosys.qtisearch:qti-search-bank-api-spring-boot-starter:0.1.0-SNAPSHOT"
-testImplementation "com.iosys.qtisearch:qti-search-bank-api-testkit:0.1.0-SNAPSHOT"
+implementation "com.iosys.qtisearch:qti-search-bank-api-spring-boot-starter:0.1.0"
+testImplementation "com.iosys.qtisearch:qti-search-bank-api-testkit:0.1.0"
 ```
 
 Provider bean을 구현하면 SDK가 `/bank-api/*` controller를 자동 등록한다.

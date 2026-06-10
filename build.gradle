@@ -6,7 +6,7 @@ plugins {
 }
 
 group = 'com.iosys.qtisearch'
-version = '0.1.0-SNAPSHOT'
+version = '0.1.0'
 
 ext.bankApiArtifactIds = [
     ':bank-api-contract': 'qti-search-bank-api-contract',
